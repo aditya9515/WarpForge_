@@ -1,5 +1,11 @@
 # WarpForge
 
+## Reading guide
+
+- For a first build without a GPU, start with the [CPU-only build and CI boundary](#cpu-only-build-and-ci-boundary) and the [CPU workflow](.github/workflows/cpu.yml).
+- For kernel measurements and MiniInfer, start with the [portfolio snapshot](#portfolio-snapshot). Check hardware, input sizes and numerical tolerance before comparing timings.
+- [GPU verification](.github/workflows/gpu-self-hosted.yml) is a separate manual workflow on a self-hosted runner. A CPU check alone does not verify CUDA performance.
+
 WarpForge is a CUDA/C++ performance-engineering project spanning measured GPU fundamentals and a small, validated LLaMA-style inference runtime called MiniInfer.
 
 The project is aimed at learning and demonstrating production-minded GPU engineering: numerical correctness, controlled benchmarking, profiler-guided optimization, NVIDIA library integration, and clear explanations of why performance changes.
